@@ -1,0 +1,12 @@
+{
+  "base": "ozempic_jingle.mp3",
+  "donor": "entitled_to_compensation.wav",
+  "gap_ms": [1200, 2100],
+  "donor_word_ms": [3400, 4300],
+  "pitch_semitones": 2,
+  "layers": [
+    {"file": "chernobyl_alarm.mp3", "gain_db": -6},
+    {"file": "twerk_loop.mp3", "gain_db": 6}
+  ],
+  "video": null
+}
